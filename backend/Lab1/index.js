@@ -10,6 +10,6 @@ myEmmiter.on("exit", (teacher)=>{
     console.log(`class finished by ${teacher}`);
 });
 
-myEmmiter.emit("greet", "Akshat")
-myEmmiter.emit("GameOn", "Akshat")
-myEmmiter.emit("exit", "Akshat")
+myEmmiter.emit("greet", "Anaahita")
+myEmmiter.emit("GameOn", "Anaahita")
+myEmmiter.emit("exit", "Anaahita")
